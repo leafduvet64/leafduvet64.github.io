@@ -3,12 +3,13 @@
     "id": "youtube",
     "displayName": "Youtube",
     "url": "https://www.youtube.com/@leafduvet64",
-    "style": "#cfffcf"
+    "style": "#ff0033"
   },
   {
     "id": "twitch",
     "displayName": "Twitch",
-    "url": "https://www.twitch.tv/leafduvet64"
+    "url": "https://www.twitch.tv/leafduvet64",
+    "style": "#a970ff"
   },
 
   "<br>",
@@ -16,22 +17,26 @@
   {
     "id": "twitter",
     "displayName": "Twitter(現X)",
-    "url": "https://x.com/leafduvet6401"
+    "url": "https://x.com/leafduvet6401",
+    "style": "#1d9bf0"
   },
   {
     "id": "bluesky",
     "displayName": "Bluesky",
-    "url": "https://bsky.app/profile/leafduvet64.bsky.social"
+    "url": "https://bsky.app/profile/leafduvet64.bsky.social",
+    "style": "#0f73ff"
   },
   {
     "id": "karotter",
     "displayName": "Karotter",
-    "url": "https://karotter.com/profile/leafduvet64"
+    "url": "https://karotter.com/profile/leafduvet64",
+    "style": "#1f88f7"
   },
   {
     "id": "instagram",
     "displayName": "Instagram",
-    "url": "https://www.instagram.com/leafduvet64"
+    "url": "https://www.instagram.com/leafduvet64",
+    "style": "linear-gradient( to right, rgba(247, 207, 0, 0.7), rgba(246, 37, 2, 0.7) 45%, rgba(182, 47, 82, 0.7) 75%, rgba(113, 58, 166, 0.7) )"
   },
   {
     "id": "tiktok",
@@ -44,12 +49,14 @@
   {
     "id": "github",
     "displayName": "Github",
-    "url": "https://github.com/leafduvet64"
+    "url": "https://github.com/leafduvet64",
+    "style": "#010409"
   },
   {
     "id": "gitty",
     "displayName": "Gitty",
-    "url": "https://gitty-code.com/user/leafduvet64"
+    "url": "https://gitty-code.com/user/leafduvet64",
+    "style": "#ecba2d"
   },
 
   "<br>",
@@ -57,7 +64,8 @@
   {
     "id": "linestore",
     "displayName": "Line Store",
-    "url": "https://store.line.me/stickershop/author/6424576/"
+    "url": "https://store.line.me/stickershop/author/6424576/",
+    "style": "#06c755"
   },
 
   "<br>",
@@ -65,7 +73,8 @@
   {
     "id": "vrchat",
     "displayName": "VRChat",
-    "url": "https://vrchat.com/home/user/usr_d1b967c4-3201-47af-a316-6cadfad1c4a3"
+    "url": "https://vrchat.com/home/user/usr_d1b967c4-3201-47af-a316-6cadfad1c4a3",
+    "style": "#232931"
   },
 
   "<br>",
