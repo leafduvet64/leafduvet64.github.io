@@ -1,65 +1,77 @@
-{
-  "youtube": {
+[
+  {
+    "id": "youtube",
     "displayName": "Youtube",
     "url": "https://www.youtube.com/@leafduvet64"
   },
-  "twitch": {
+  {
+    "id": "twitch",
     "displayName": "Twitch",
     "url": "https://www.twitch.tv/leafduvet64"
   },
 
-  "#0": "<br>",
+  "<br>",
 
-  "twitter": {
+  {
+    "id": "twitter",
     "displayName": "Twitter(現X)",
     "url": "https://x.com/leafduvet6401"
   },
-  "karotter": {
-    "displayName": "Karotter",
-    "url": "https://karotter.com/profile/leafduvet64"
-  },
-  "bluesky": {
+  {
+    "id": "bluesky",
     "displayName": "Bluesky",
     "url": "https://bsky.app/profile/leafduvet64.bsky.social"
   },
-  "instagram": {
+  {
+    "id": "karotter",
+    "displayName": "Karotter",
+    "url": "https://karotter.com/profile/leafduvet64"
+  },
+  {
+    "id": "instagram",
     "displayName": "Instagram",
     "url": "https://www.instagram.com/leafduvet64"
   },
-  "tiktok": {
+  {
+    "id": "tiktok",
     "displayName": "Tiktok",
     "url": "https://www.tiktok.com/@leafduvet64"
   },
 
-  "#1": "<br>",
+  "<br>",
 
-  "github": {
+  {
+    "id": "github",
     "displayName": "Github",
     "url": "https://github.com/leafduvet64"
   },
-  "gitty": {
+  {
+    "id": "gitty",
     "displayName": "Gitty",
     "url": "https://gitty-code.com/user/leafduvet64"
   },
 
-  "#2": "<br>",
+  "<br>",
 
-  "vrchat": {
-    "displayName": "VRChat",
-    "url": "https://vrchat.com/home/user/usr_d1b967c4-3201-47af-a316-6cadfad1c4a3"
-  },
-
-  "#3": "<br>",
-
-  "linestore": {
+  {
+    "id": "linestore",
     "displayName": "Line Store",
     "url": "https://store.line.me/stickershop/author/6424576/"
   },
 
-  "#4": "<br>",
+  "<br>",
 
-  "devices": {
+  {
+    "id": "vrchat",
+    "displayName": "VRChat",
+    "url": "https://vrchat.com/home/user/usr_d1b967c4-3201-47af-a316-6cadfad1c4a3"
+  },
+
+  "<br>",
+
+  {
+    "id": "devices",
     "displayName": "所持しているデバイス",
     "url": "https://leafduvet64.github.io/devices.html"
   }
-}
+]
