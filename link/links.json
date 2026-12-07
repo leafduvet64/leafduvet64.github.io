@@ -2,7 +2,8 @@
   {
     "id": "youtube",
     "displayName": "Youtube",
-    "url": "https://www.youtube.com/@leafduvet64"
+    "url": "https://www.youtube.com/@leafduvet64",
+    "style": "#cfffcf"
   },
   {
     "id": "twitch",

@@ -45,16 +45,10 @@
         }
         #instagram {
             /* https://migi.me/css/instagram-gradation-button/ */
-            background-image: linear-gradient(to right,
-            rgba(247, 207, 0, 0.7),
-            rgba(246, 37, 2, 0.7) 45%,
-            rgba(182, 47, 82, 0.7) 75%,
-            rgba(113, 58, 166, 0.7)
-            );
+            background-image: linear-gradient( to right, rgba(247, 207, 0, 0.7), rgba(246, 37, 2, 0.7) 45%, rgba(182, 47, 82, 0.7) 75%, rgba(113, 58, 166, 0.7) );
         }
         #karotter {
             background-color: #1f88f7;
-            color: #fff;
         }
         #github {
             background-color: #010409;
@@ -98,6 +92,7 @@
           const id = value['id'] ?? '';
           const displayName = value['displayName'] ?? '';
           const url = value['url'] ?? '';
+          const style = value['style'] ?? '';
 
           //文字列ならそのまま表示
           var html = value;
@@ -107,6 +102,13 @@
 
           //内容関連
           const content = domParser.parseFromString(html, 'text/html');
+          if(typeof value !== "string") {
+            if(style.charAt(0) !== '#') {
+              content.getElementById(id).style.backgroundImage = style;
+            } else {
+              content.getElementById(id).style.backgroundColor = style;
+            }
+          }
           document.getElementById('list').append(content.body);
         }
     </script>
