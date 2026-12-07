@@ -74,35 +74,13 @@
 <body>
     <script type="module">
         //#region 1
-        //ちょっとでもサーバーへの負荷を減らしたかった
-        //localStorageの参考元: https://qiita.com/fe2030/items/4fd6f6e35b34cde08e2d
-        const fetchLink = async (url = '', next = 5000) => {
+        //(もう使ってない)localStorageの参考元: https://qiita.com/fe2030/items/4fd6f6e35b34cde08e2d
+        const fetchLink = async (url = '') => {
             console.time('link');
-            const fetchDate = parseInt(localStorage.getItem('link_fetch_date'));
-
-            //fetchDateがなかったら、現在の時間を設定する
-            if(!fetchDate) localStorage.setItem('link_fetch_date', Date.now());
-            if(fetchDate > Date.now()) {
-                //fetchDateが存在するかつ、現在の時間の方が小さいなら処理を中断する
-                var contents = JSON.parse(localStorage.getItem('link_fetch_content'));
-                console.log(`local: ${Object.keys(contents).length}`);
-                console.timeEnd('link');
-                return contents;
-            }
-
-            //制限の時間を設定する
-            const nextDate = Date.now() + next;
-            localStorage.setItem('link_fetch_date', nextDate);
-            console.log(`Next Date: ${nextDate}`);
-
-            //fetchする
+            //Fetchする
             const fetchData = await fetch(`https://leafduvet64.github.io${url}`);
             const jsonData = JSON.parse(await fetchData.text());
-            console.log(`fetch: ${Object.keys(jsonData).length}`);
-
-            //localStorageにJSONパースしたjsonDataを設定する
-            localStorage.setItem('link_fetch_content', JSON.stringify(jsonData));
-
+            console.log(`Length: ${jsonData.length}`);
             console.timeEnd('link');
             return jsonData;
         }
@@ -121,13 +99,14 @@
           const displayName = value['displayName'] ?? '';
           const url = value['url'] ?? '';
 
+          //文字列ならそのまま表示
           var html = value;
           if(typeof value !== "string") {
-            //要素
             html = `<a class="link" id="${id}" href="${url}">${displayName}</a>`;
           }
-          var content = domParser.parseFromString(html, 'text/html');
-          //書き込み
+
+          //内容関連
+          const content = domParser.parseFromString(html, 'text/html');
           document.getElementById('list').append(content.body);
         }
     </script>
@@ -141,9 +120,9 @@
     　　　（　´∀｀）<br>
     　　　(　O┬O    <br>
     ≡◎-ヽJ┴◎      <br>
-    <div id="block_grass">■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■</div>
-    <div id="block_soil">■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■</div>
-    <div id="block_soil">■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■</div>
+    <div id="block_grass">■■■■■■■■■■■■■■</div>
+    <div id="block_soil">■■■■■■■■■■■■■■</div>
+    <div id="block_soil">■■■■■■■■■■■■■■</div>
     <a href="https://aa.kaomoji-copy.com/omaemona/">↑のソース</a>
     </p>
 </body>
